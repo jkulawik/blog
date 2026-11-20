@@ -1,0 +1,56 @@
+{{- /*
+
+if inline markdown images are ever needed:
+
+{{- if or .IsBlock .Title -}}
+  <figure>
+    <img src="{{ .Destination | safeURL }}" alt="{{ .Text }}">
+    {{- with .Title }}
+      <figcaption>{{ . | markdownify }}</figcaption>
+    {{- end }}
+  </figure>
+{{- else -}}
+  <img src="{{ .Destination | safeURL }}" alt="{{ .Text }}">
+{{- end -}}
+
+*/}}
+
+
+{{- $maxWidth := 800 -}}
+{{- $cleanPath := strings.TrimPrefix "/" ((urls.Parse .Destination).Path) -}}
+{{- $src := .Destination | safeURL -}}
+{{- $width := "" -}}
+{{- $height := "" -}}
+
+{{- $res := .Page.Resources.GetMatch $cleanPath -}}
+{{- if not $res -}}
+  {{- $res = resources.Get $cleanPath -}}
+{{- end -}}
+
+{{- with $res -}}
+  {{- if and (eq .MediaType.MainType "image") (ne .MediaType.SubType "svg") (ne .MediaType.SubType "gif") -}}
+    {{- $targetWidth := cond (gt .Width $maxWidth) $maxWidth .Width -}}
+    {{- $spec := printf "%dx webp q85" $targetWidth -}}
+    {{- with .Resize $spec -}}
+      {{- $src = .RelPermalink -}}
+      {{- $width = .Width -}}
+      {{- $height = .Height -}}
+    {{- end -}}
+  {{- else -}}
+    {{- $width = .Width -}}
+    {{- $height = .Height -}}
+  {{- end -}}
+{{- end -}}
+
+<figure>
+  <img
+    src="{{ $src }}"
+    alt="{{ .Text }}"
+    {{- if and $width $height }} width="{{ $width }}" height="{{ $height }}" {{ end }}
+    loading="lazy"
+    decoding="async"
+  />
+  {{- with .Title }}
+    <figcaption>{{ . | markdownify }}</figcaption>
+  {{- end }}
+</figure>

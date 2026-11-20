@@ -118,9 +118,8 @@ In the case of Haruspex, they also did something that makes him look uncanny.
 On a semi-related note, the English voice actor for the Bachelor has been replaced.
 I do like the new one, but the previous one did a great job and I miss him.
 
-{{< callout type="info" >}}
-  **Update**: there are rumours that this is a temporary actor for the demo.
-{{< /callout >}}
+> [!NOTE]
+> There are rumours that this is a temporary actor for the demo.
 
 Lastly, the performance is in the gutter once again.
 Pathologic 2 was infamously unoptimized, with the console port being basically unplayable.

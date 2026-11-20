@@ -1,0 +1,5 @@
+{{- $title := or .AlertTitle (strings.FirstUpper .AlertType) -}}
+<blockquote data-type="{{ .AlertType }}">
+  <p class="alert-title"><strong>{{ $title }}:</strong></p>
+  {{ .Text }}
+</blockquote>

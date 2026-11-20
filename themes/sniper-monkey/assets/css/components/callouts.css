@@ -1,0 +1,76 @@
+/* Default (light) accent tokens per alert type */
+blockquote[data-type] {
+  --alert-accent: #1f6feb;
+  border-left-color: var(--alert-accent);
+  background-color: color-mix(in srgb, var(--alert-accent) 10%, var(--highlighted-background-color));
+}
+
+blockquote[data-type] > p:first-child > strong:first-child {
+  color: var(--alert-accent);
+}
+
+/* Light theme palette */
+blockquote[data-type="note"] {
+  --alert-accent: #1f6feb; /* Blue */
+}
+
+blockquote[data-type="tip"] {
+  --alert-accent: #1a7f37; /* Green */
+}
+
+blockquote[data-type="important"] {
+  --alert-accent: #8250df; /* Purple */
+}
+
+blockquote[data-type="warning"] {
+  --alert-accent: #9a6700; /* Amber / Yellow */
+}
+
+blockquote[data-type="caution"] {
+  --alert-accent: #cf222e; /* Red */
+}
+
+/* Dark theme palette (system preference) */
+@media (prefers-color-scheme: dark) {
+  blockquote[data-type="note"] {
+    --alert-accent: #58a6ff;
+  }
+
+  blockquote[data-type="tip"] {
+    --alert-accent: #3fb950;
+  }
+
+  blockquote[data-type="important"] {
+    --alert-accent: #a371f7;
+  }
+
+  blockquote[data-type="warning"] {
+    --alert-accent: #d29922;
+  }
+
+  blockquote[data-type="caution"] {
+    --alert-accent: #f85149;
+  }
+}
+
+/* Manual theme class overrides matching holiday.css */
+.holiday-css-light blockquote[data-type="note"] { --alert-accent: #1f6feb; }
+.holiday-css-light blockquote[data-type="tip"] { --alert-accent: #1a7f37; }
+.holiday-css-light blockquote[data-type="important"] { --alert-accent: #8250df; }
+.holiday-css-light blockquote[data-type="warning"] { --alert-accent: #9a6700; }
+.holiday-css-light blockquote[data-type="caution"] { --alert-accent: #cf222e; }
+
+.holiday-css-dark blockquote[data-type="note"] { --alert-accent: #58a6ff; }
+.holiday-css-dark blockquote[data-type="tip"] { --alert-accent: #3fb950; }
+.holiday-css-dark blockquote[data-type="important"] { --alert-accent: #a371f7; }
+.holiday-css-dark blockquote[data-type="warning"] { --alert-accent: #d29922; }
+.holiday-css-dark blockquote[data-type="caution"] { --alert-accent: #f85149; }
+
+/* Inline callout title */
+blockquote[data-type] > .alert-title {
+  display: inline;
+}
+
+blockquote[data-type] > .alert-title + p {
+  display: inline;
+}

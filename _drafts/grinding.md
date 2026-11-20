@@ -1,7 +1,6 @@
 ---
 type: blog
 title:  "Grinding"
-subtitle: "bla bla"
 tags: [game-critique]
 ---
 

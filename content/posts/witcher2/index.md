@@ -36,9 +36,9 @@ The game is already very orange because of that visual effect, but to make matte
 Many parts of the Witcher 2's art are still **gorgeous** though. The locations are quite good and manage to sell their darkness despite the game being very colorful. This game also has some of the best fantasy fashion and armour design I've seen. I love the way the faces are stylized, and how the clothing takes inspiration from real reneissance fashion and runs wild with it.
 
 {{< gallery >}}
-	{{< gallery-item src="trio.jpg" >}}
-    {{< gallery-item src="filippa.jpg" >}}
-    {{< gallery-item src="armor.webp" >}}
+  {{< gallery-item src="trio.jpg" >}}
+  {{< gallery-item src="filippa.jpg" >}}
+  {{< gallery-item src="armor.webp" >}}
 {{< /gallery >}}
 
 It's just a shame that this pop-fantasy style got solidified in Witcher 3... without the cool clothing. But let's stay with Witcher 2.
@@ -57,7 +57,7 @@ Oh my god, the interface. The UI and UX of this game hit you like a wet rag. It'
 
 In use, it is apparent that the UI was designed with consoles in mind, although I have a suspicion that it is very inconvenient on a controller anyway. Moreover, the interface has slow fade animations everywhere, and some of the buttons do not make sounds, which feels really weird when others do.
 
-![](inventory.webp)
+![](ui-inventory.webp)
 
 I think the handling of mouse input is why the interface feels unresponsive. The cursor seems to slightly lag behind your actual mouse movement and has painfully low sensitivity -- and you cannot change it at all. Such a setting would have alone helped tremendously.
 

@@ -1,0 +1,18 @@
+{{ define "main" }}
+  <hgroup>
+    <h1>{{ .Title }}</h1>
+
+    {{ if .Date }}
+      <p><i>{{ partial "utils/post-date.html" . -}}</i></p>
+    {{ end }}
+
+    {{ partial "utils/tag-list.html" . -}}
+  
+  </hgroup>
+  
+  {{ if .Params.subtitle }}
+    <p><strong>{{ .Params.subtitle }}</strong></p>
+  {{ end }}
+
+  {{ .Content }}
+{{ end }}

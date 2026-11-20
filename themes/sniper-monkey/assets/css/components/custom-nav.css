@@ -1,0 +1,27 @@
+
+/* 1. Base (mobile) styles: clean vertical list */
+nav > ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* 2. Desktop styles: switch to horizontal flex row at 640px+ */
+@media (min-width: 640px) {
+  nav > ul {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  /* First right-aligned item takes remaining space to push the group right */
+  nav > ul > li[data-align="right"] {
+    margin-left: auto;
+  }
+
+  /* Subsequent right-aligned items stay together instead of splitting */
+  nav > ul > li[data-align="right"] ~ li[data-align="right"] {
+    margin-left: 0;
+  }
+}

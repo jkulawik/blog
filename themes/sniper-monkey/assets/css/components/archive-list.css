@@ -1,0 +1,23 @@
+.archive-list {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 1.5rem;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 2.5rem;
+  row-gap: 0.65rem;
+}
+
+.archive-list li {
+  display: grid;
+  grid-template-columns: subgrid;
+  grid-column: 1 / -1;
+  align-items: baseline;
+  margin-bottom: 0; /* row-gap on .archive-list now handles vertical spacing */
+}
+
+.archive-list li > i,
+.archive-list li > time {
+  font-style: italic;
+  white-space: nowrap;
+}

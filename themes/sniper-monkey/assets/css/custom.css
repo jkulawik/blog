@@ -1,0 +1,51 @@
+@import "components/callouts.css";
+@import "components/custom-nav.css";
+@import "components/archive-list.css";
+@import "components/gallery-grid.css";
+
+:root {
+  --dark-background-color: #01242e;
+} 
+
+blockquote {
+  font-style: italic;
+  margin-left: 2rem;
+  margin-right: 3rem;
+}
+
+figcaption {
+  color: #8f8d8d;
+  max-width: 75%;  /* narrower than figure img */
+  margin-inline: auto; /* centers the caption */
+}
+
+figure img {
+  width: 85%;       /* text column width */
+  max-width: 100%;  /* Never overflows smaller containers */
+  height: auto;     /* Preserves aspect ratio */
+}
+
+h2 {
+  /* underline h2 like in mediawiki */
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.2rem;
+}
+
+header > h2 {
+  /* no underline in website header */
+  border-bottom: none;
+  text-align: left;
+}
+
+hgroup p {
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+
+hgroup p:first-child {
+  margin-top: 0;
+}
+
+hgroup p:last-child {
+  margin-bottom: 0;
+}

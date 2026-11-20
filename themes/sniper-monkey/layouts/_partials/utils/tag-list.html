@@ -1,0 +1,9 @@
+
+{{ if .Params.Tags }}
+  <p>
+    {{ range .Params.tags }}
+    <small><a href="{{ add (absURL `tags/`) (.) }}">#{{ . }}</a></small>
+    {{ end }}
+  </p>
+{{ end }}
+

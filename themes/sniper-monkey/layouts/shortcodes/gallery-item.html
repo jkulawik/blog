@@ -1,0 +1,53 @@
+{{- $src := .Get "src" -}}
+{{- $alt := .Get "alt" | default "" -}}
+{{- $caption := .Get "caption" | default "" -}}
+
+{{- with $src -}}
+  {{- $cleanPath := strings.TrimPrefix "/" ((urls.Parse .).Path) -}}
+  {{- $thumbSrc := . | safeURL -}}
+  {{- $thumbWidth := "" -}}
+  {{- $thumbHeight := "" -}}
+  {{- $fullSrc := . | safeURL -}}
+
+  {{- $res := $.Page.Resources.GetMatch $cleanPath -}}
+  {{- if not $res -}}
+    {{- $res = resources.Get $cleanPath -}}
+  {{- end -}}
+
+  {{- with $res -}}
+    {{- if and (eq .MediaType.MainType "image") (ne .MediaType.SubType "svg") (ne .MediaType.SubType "gif") -}}
+      {{- $thumbW := cond (gt .Width 600) 600 .Width -}}
+      {{- with .Resize (printf "%dx webp q85" $thumbW) -}}
+        {{- $thumbSrc = .RelPermalink -}}
+        {{- $thumbWidth = .Width -}}
+        {{- $thumbHeight = .Height -}}
+      {{- end -}}
+
+      {{- $fullW := cond (gt .Width 1600) 1600 .Width -}}
+      {{- with .Resize (printf "%dx webp q85" $fullW) -}}
+        {{- $fullSrc = .RelPermalink -}}
+      {{- end -}}
+    {{- else -}}
+      {{- $thumbSrc = .RelPermalink -}}
+      {{- $thumbWidth = .Width -}}
+      {{- $thumbHeight = .Height -}}
+      {{- $fullSrc = .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+
+  <a
+    class="gallery-square"
+    href="{{ $fullSrc }}"
+    target="_blank"
+    rel="noopener"
+    {{- with $caption }} title="{{ . }}"{{ end -}}
+  >
+    <img
+      src="{{ $thumbSrc }}"
+      alt="{{ $alt }}"
+      {{- if and $thumbWidth $thumbHeight }} width="{{ $thumbWidth }}" height="{{ $thumbHeight }}" {{ end }}
+      loading="lazy"
+      decoding="async"
+    />
+  </a>
+{{- end -}}

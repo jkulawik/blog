@@ -3,6 +3,7 @@ type: blog
 title:  "Frostpunk 2"
 tags: [game-review]
 date: 2024-10-20
+summary: "A fantastic politics simulator, but misses its predecessor's tight gameplay design"
 ---
 
 ![](logo.jpg)

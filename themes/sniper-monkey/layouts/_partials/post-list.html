@@ -1,0 +1,24 @@
+{{ range (.Pages.GroupByDate "2006") }}
+    <section>
+      <h2>{{ .Key }}</h2>
+      <ul class="archive-list">
+        {{ range .Pages.ByDate.Reverse }}
+          <li>
+            <i>{{ partial "utils/post-date-short.html" . -}}</i>
+
+            <hgroup>
+              <strong><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></strong>
+
+              <!-- <p>{{ partial "utils/tag-list.html" . -}}</p> -->
+              <p>
+                <small>
+                  {{ or .Params.summary .Params.subtitle | markdownify}}
+                </small>
+              </p>
+            </hgroup>
+
+          </li>
+        {{ end }}
+      </ul>
+    </section>
+  {{ end }}
