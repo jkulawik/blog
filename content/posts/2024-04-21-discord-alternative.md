@@ -4,6 +4,7 @@ title:  "The futile quest for a Discord alternative"
 subtitle: "Reviewing every texting app I know of in terms of future-proofing and features"
 tags: [software]
 date: 2024-04-21
+slug: discord-alternative
 ---
 
 Come with me on the fruitless journey of trying to find a good Discord replacement.

@@ -1,7 +1,11 @@
-baseURL: https://jkulawik.github.io
+baseURL: https://jkulawik.github.io/blog
 locale: en-gb
 title: Sniper Monkey
 theme: sniper-monkey
+
+permalinks:
+  page:
+    posts: /posts/:slugorcontentbasename/
 
 menu:
   main:

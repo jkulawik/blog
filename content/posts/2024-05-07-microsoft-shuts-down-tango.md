@@ -4,6 +4,7 @@ title:  "Microsoft shuts down Tango Gameworks"
 subtitle: "Or how corporate *will* kill your darlings"
 tags: [game-industry]
 date: 2024-05-07
+slug: microsoft-shuts-down-tango
 ---
 
 Remember how I [expressed concern](discord-alternative) about Discord being potentially bought by Microsoft like two weeks ago?

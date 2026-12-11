@@ -4,6 +4,7 @@ title:  "Subnautica: why some games should not be replayed"
 subtitle: "How one of my favorite games turned into a slog"
 tags: [game-critique, replay]
 date: 2024-12-18
+slug: subnautica
 ---
 
 Subnautica made a huge impression on me; in 2023 I put it in my top 4 favorite games of all time.

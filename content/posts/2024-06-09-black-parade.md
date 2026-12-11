@@ -4,6 +4,7 @@ title:  "Thief: The Black Parade"
 subtitle: "Or: If I had a nickel for every time fans created a mod better than the original games, I'd have two nickels -- which isn't a lot, but it's weird that it happened twice"
 tags: [game-review]
 date: 2024-06-09
+slug: black-parade
 ---
 
 ![](https://www.thiefguild.com/media/uploads/4/4e9a/4e9a7301-3261-4df6-aba7-9fa2917fa289/tbp_cover2jpg.jpg)
