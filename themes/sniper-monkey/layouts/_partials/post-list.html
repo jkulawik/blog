@@ -7,14 +7,16 @@
             <i>{{ partial "utils/post-date-short.html" . -}}</i>
 
             <hgroup>
-              <strong><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></strong>
+              <!-- <strong> -->
+                <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+              <!-- </strong> -->
 
               <!-- <p>{{ partial "utils/tag-list.html" . -}}</p> -->
-              <p>
+              <!-- <p>
                 <small>
                   {{ or .Params.summary .Params.subtitle | markdownify}}
                 </small>
-              </p>
+              </p> -->
             </hgroup>
 
           </li>
