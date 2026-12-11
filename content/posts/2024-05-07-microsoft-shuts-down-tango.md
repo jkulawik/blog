@@ -7,7 +7,7 @@ date: 2024-05-07
 slug: microsoft-shuts-down-tango
 ---
 
-Remember how I [expressed concern](discord-alternative) about Discord being potentially bought by Microsoft like two weeks ago?
+Remember how I [expressed concern](/posts/2024-04-21-discord-alternative) about Discord being potentially bought by Microsoft like two weeks ago?
 
 Yeah, haha... [they just shut down two estemeed game studios](https://www.ign.com/articles/microsoft-closes-redfall-developer-arkane-austin-hifi-rush-developer-tango-gameworks-and-more-in-devastating-cuts-at-bethesda).
 

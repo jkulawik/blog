@@ -7,6 +7,12 @@ permalinks:
   page:
     posts: /posts/:slugorcontentbasename/
 
+markup:
+  goldmark:
+    renderHooks:
+      link:
+        useEmbedded: always
+
 menu:
   main:
     - name: Home
