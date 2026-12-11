@@ -2,6 +2,7 @@ baseURL: https://jkulawik.github.io/blog
 locale: en-gb
 title: Sniper Monkey
 theme: sniper-monkey
+timeZone: Europe/Warsaw
 
 permalinks:
   page:
@@ -12,6 +13,10 @@ markup:
     renderHooks:
       link:
         useEmbedded: always
+
+caches:
+  images:
+    dir: :cacheDir/images
 
 menu:
   main:
